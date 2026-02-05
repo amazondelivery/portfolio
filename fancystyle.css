@@ -1,0 +1,229 @@
+html {
+    background-color: rgb(254, 244, 220);
+}
+
+.heading {
+    margin-top: 25px;
+    align-items:center;
+    display:flex;
+    justify-content:center;
+    flex-direction:column;
+
+    font-family: fancyFont;
+    font-size: 60px;
+}
+
+h1 {
+    padding: 0;
+    margin: 0;
+    margin-right: 400px;
+}
+
+h3 {
+    padding: 0;
+    margin: 0;
+    margin-left: 350px;
+}
+
+#nameSubtitle {
+    font-size: 50px;
+}
+
+@font-face {
+    font-family: fancyFont;
+    src: url(assets/Birthstone-Regular.ttf);
+}
+
+@font-face {
+    font-family: fancyFontSmall;
+    src: url(assets/Ephesis-Regular.ttf);
+}
+
+#textBox {
+    display: none;
+}
+
+#actualTextBox {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+
+    font-family: fancyFont;
+    font-size: 30px;
+    margin: 30px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+#profileIcon {
+    display: block;
+    margin:auto;
+    width: 20%;
+    height: 20%;
+    margin-top: 25px;
+    animation-name: Hello;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+    animation-delay: 2s;
+
+    border-radius: 2px;
+}
+
+@keyframes Hello {
+    from {transform: translateY(3px);}
+    to {transform: translateY(0);}
+}
+
+/* This was the only way to undo the line breaks that I put in the html while preserving them in the other one */
+br {
+    display:none;
+}
+
+.bottomLinks {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+a {
+    border:solid;
+    border-radius: 30px;
+    border-color: black;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    margin: 50px;
+    margin-top: 10px;
+    background: linear-gradient(rgb(251, 240, 216), rgb(255, 242, 212));
+}
+
+a:hover {
+    opacity: 0.7;
+    background: linear-gradient(rgb(255, 252, 244), rgb(255, 247, 230));
+}
+
+.bottomLinks button {
+    border:solid;
+    border-radius: 30px;
+    border-color: black;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    margin: 50px;
+    margin-top: 10px;
+}
+
+.bottomLinks button:hover {
+    opacity: 0.5;
+}
+
+#retroText {
+    display:none;
+}
+
+.nameTitle {
+    font-family: fancyFont;
+    padding-left: 30px;
+    padding-top: 30px;
+    font-size: 130px;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+    text-decoration: underline;
+}
+
+#githubLink {
+    display: none;
+    font-size: 25px;
+    padding: 10px;
+    background: linear-gradient(rgb(252, 207, 180), rgb(255, 238, 169));
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#nameSubtitle {
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+.subheader {
+    margin-left: 30px;
+    font-family: fancyFont;
+    font-size: 60px;
+    margin-bottom: 10px;
+    margin-top: 40px;
+}
+
+.whitetext {
+    margin-left: 40px;
+    font-family: fancyFontSmall;
+    font-size: 30px;
+}
+
+#bannerEnergize {
+    width: 50%;
+    height: 300px;
+    margin-left: 30px;
+
+    font-family: miss16bit;
+
+    background-image: url('assets/energize.png');
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: left -5px center;
+
+    border-color: black;
+    border-style: double;
+    border-width: 10px; 
+    padding: 5px;
+
+    /* puts things on top of each other instead of side by side */
+    flex-direction:column;
+}
+
+#bannerColorGuard {
+    width: 50%;
+    height: 300px;
+    margin-left: 30px;
+
+    font-family: miss16bit;
+
+    background-image: url('assets/colorguard.png');
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: left -5px center;
+
+    border-color: black;
+    border-style: double;
+    border-width: 10px; 
+    padding: 5px;
+
+    /* puts things on top of each other instead of side by side */
+    flex-direction:column;
+}
+
+.gitlink {
+    display:none;
+}
+
+.subsubheader {
+    margin-left: 30px;
+    font-family: fancyFont;
+    font-size: 60px;
+    margin-bottom: 40px;
+    margin-top: 0px;
+}
+
+.inlinetag {
+    font-size: 20px;
+    margin-left: 2px;
+    border-width: 1px;
+    font-family: fancyFont;
+}
+
+.margin-left {
+    margin-left: 30px;
+}
+

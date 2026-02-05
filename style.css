@@ -1,0 +1,328 @@
+
+/* Credit to https://www.w3schools.com/css/css3_fonts.asp for instructions on how to use custom fonts*/
+@font-face {
+    font-family: miss16bit;
+    src: url(assets/Miss16Bit-XGEYG.ttf);
+}
+
+@font-face {
+    font-family: arcade;
+    src: url(assets/SuperLegendBoy-4w8Y.ttf);
+}
+
+/* Credit to https://www.rw-designer.com/cursor-set/minecraft-gui for the custom Minecraft cursor*/
+html {
+    height: 80%;
+    padding: 30px;
+    /*this is supposed to make a repeating striped background*/
+    background-image: repeating-linear-gradient(-45deg, #4b252a, #4b252a 20px, #54292f 5px, #54292f 40px);
+    cursor: url('assets/normal_select.cur'), auto;
+    user-select:none;
+}
+
+#mainbody {
+    overflow:hidden;
+}
+
+/* Changing the cursor for link hovering to the minecraft one */
+a:hover {
+    cursor: url('assets/link_select.cur'), auto;
+}
+
+.heading {
+
+    width: 98%;
+    height: 300px;
+
+    font-family: miss16bit;
+
+    background-image: url('assets/sunset.png');
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: left -5px center;
+
+    border-color: rgb(239, 165, 183);
+    border-style: ridge;
+    border-width: 10px; 
+    padding: 5px;
+
+    /* puts things on top of each other instead of side by side */
+    flex-direction:column;
+}
+
+#bannerOther {
+    width: 98%;
+
+    font-family: miss16bit;
+
+    border-color: rgb(238, 203, 146);
+    border-style:double;
+    border-width: 10px; 
+    padding: 5px;
+    margin-bottom: 50px;
+
+    /* puts things on top of each other instead of side by side */
+    flex-direction:column; 
+}
+
+#bannerEnergize {
+    width: 98%;
+    height: 300px;
+
+    font-family: miss16bit;
+
+    background-image: url('assets/energize.png');
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: left -5px center;
+
+    border-color: rgb(239, 165, 183);
+    border-style: ridge;
+    border-width: 10px; 
+    padding: 5px;
+
+    /* puts things on top of each other instead of side by side */
+    flex-direction:column;
+}
+
+#bannerColorGuard {
+    width: 98%;
+    height: 300px;
+
+    font-family: miss16bit;
+
+    background-image: url('assets/colorguard.png');
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: left -5px center;
+
+    border-color: rgb(239, 165, 183);
+    border-style: ridge;
+    border-width: 10px; 
+    padding: 5px;
+
+    /* puts things on top of each other instead of side by side */
+    flex-direction:column;
+}
+
+.nameTitle {
+    /* basically just makes it so all the stuff is centered */
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 75px;
+    margin-top: 10px;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    color:rgb(238, 203, 146);
+}
+
+#nameTitleMain {
+    color: black;
+}
+
+a {
+    color: rgb(226, 215, 215);
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#buttonBottom {
+    color: rgb(226, 215, 215);
+    margin-left: 20px;
+    margin-right: 20px;
+    text-decoration:none;
+    background:none;
+    font-family: arcade;
+}
+
+a:visited {
+    color: rgb(226, 215, 215);
+}
+
+#nameSubtitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: 0px;
+}
+
+#githubLink {
+    color: rgb(254, 169, 12);
+}
+
+#resume {
+    margin-left: 200px;
+}
+
+.subheader {
+    font-size: 70px;
+    font-family: arcade;
+    color: rgb(226, 215, 215);
+    justify-content:center;
+    align-items:center;
+    display: flex;
+    margin-bottom: 2px;
+}
+
+.subsubheader {
+    font-size: 50px;
+    font-family: arcade;
+    color: rgb(226, 215, 215);
+    justify-content:center;
+    align-items:center;
+    display: flex;
+    margin-bottom: 2px; 
+}
+
+#rightClickContainer {
+    width: 150px;
+    height: 100px;
+    background-color: rgb(117, 96, 96);
+    position: absolute;
+    display: inline-block;
+    bottom: 50%;
+    left: 50%;
+
+    border: solid;
+    border-width: 3px;
+    border-style: ridge;
+
+    z-index: 3;
+}
+
+#rightClickContainer button {
+    all:unset;
+    height: 15px;
+    border: none;
+    border-width: 2px;
+    overflow: hidden;
+    text-align: left;
+    padding: 2px;
+    margin: 0px;
+    padding-left: 7px;
+    width: 94%;
+    background-color: rgb(117, 96, 96);
+}
+
+#rightClickContainer hr {
+    height: 2px;
+    background-color: black;
+    padding: 0px;
+    margin: 0px;
+}
+
+#X {
+    height: 15px;
+    width: 20px;
+    top: 0px;
+    left: 0px;
+    border:solid;
+    border-width: 2px;
+    overflow: hidden;
+    text-align:center;
+    padding-top: 1px;
+    margin-left: 3px;
+}
+
+#X button {
+    all:unset;
+    font-family: miss16bit;
+    margin: 0;
+    font-size: 1;
+}
+
+#X button:active {
+    box-shadow:#3a1c20;
+    transform: translateY(1px);
+}
+
+#rightClickContainer button:active {
+    box-shadow: #3a1c20;
+    transform: translateY(2px);
+}
+
+#rightClickContainer button:hover {
+    background-color: rgb(94, 78, 78)
+}
+
+/* Credits to https://www.w3schools.com/css/css3_animations.asp for helping me with syntax */
+@keyframes Hello {
+    from {transform: translateY(300px);}
+    to {transform: translateY(0);}
+}
+
+#profileIcon {
+    margin-top: 20px;
+    height: 250px;
+    width: 250px;
+    animation-name: Hello;
+    animation-duration: 1s;
+}
+
+.inlinetag {
+    font-family: arcade;
+    text-decoration: none;
+    border: solid;
+    padding: 3px;
+    border-style: ridge;
+    border-color: grey;
+}
+
+#textBox {
+    height: auto;
+    width: 1085px;
+    vertical-align: top;
+    margin-top: 25px;
+    display: inline;
+
+    min-width: 700px;
+    flex-shrink: 1;
+}
+
+#actualTextBox {
+
+    /* its gotta be absolute to the parent image which is textBox */
+    position: absolute;
+
+    /* Makes it so that it will go on top of the image instead of below it */
+    z-index:2;
+    
+    top: 50px;
+    left: 340px;
+
+    font-size: 30px;
+    font-family: arcade;
+    font-weight: 600;
+
+    max-width: 1000px;
+}
+
+.quickRow {
+    flex-direction:column;
+    z-index: 1;
+    position: relative;
+}
+
+.whitetext {
+    color: rgb(226, 215, 215);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 100;
+    font-size: 20px;
+}
+
+.bottomLinks {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family: arcade;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#professionalText {
+    display:none;
+}
+
+
